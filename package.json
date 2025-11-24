@@ -1,0 +1,31 @@
+{
+  "name": "mf-color-list",
+  "version": "0.0.1",
+  "scripts": {
+    "clean": "rimraf dist",
+    "start": "rspack serve --mode development",
+    "build": "rspack build --mode production",
+    "build:dev": "rspack build --mode development",
+    "preview": "rspack serve --mode production --port 3000 --host 0.0.0.0 --dist-path dist"
+  },
+  "devDependencies": {
+    "@rspack/cli": "~1.2.0",
+    "@rspack/core": "~1.2.0",
+    "@rspack/plugin-react-refresh": "~1.0.1",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "~18.3.1",
+    "autoprefixer": "^10.1.0",
+    "css-loader": "^7.1.2",
+    "postcss": "^8.2.1",
+    "postcss-loader": "^8.0.0",
+    "react-refresh": "^0.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "@module-federation/enhanced": "^0.8.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sweetalert2": "^11.26.3"
+  }
+}

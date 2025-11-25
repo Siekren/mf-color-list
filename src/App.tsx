@@ -10,5 +10,4 @@ const App = () => {
     <ColorList colorsList={["#9987","#056345", "#974583"]}/>
   </>
 }
-const root = ReactDOM.createRoot(document.getElementById("app") as HTMLElement);
-root.render(<App />);
+export default App;

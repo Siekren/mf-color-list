@@ -35,7 +35,7 @@ export default defineConfig({
     // You need to set a unique value that is not equal to other applications
     uniqueName: "mf_color_list",
     // publicPath must be configured if using manifest
-    publicPath: "https://color-list.netlify.app/",
+    publicPath: "https://mf-colors.netlify.app/",
   },
 
   experiments: {
